@@ -1,8 +1,3 @@
-hιყo ι’m stᥲᥒ ᥲᥒd ι ᥣυv mყ gυᥲrdιᥲᥒ ᥲᥒgᥱᥣ gf sooosooo mυᥴh! >_<
-
-
-
-
-<img width="1170" height="1139" alt="IMG_7090" src="https://github.com/user-attachments/assets/1d122903-da56-4c32-ab76-176a12558f34" />
-<img width="592" height="20" alt="IMG_7108" src="https://github.com/user-attachments/assets/3c948095-42bc-42fe-af7c-73d5d4bf2a99" />
-
+yall b hating n ts me
+<img width="540" height="478" alt="IMG_7146" src="https://github.com/user-attachments/assets/c1ef3304-a1de-4b27-8bcf-d31279229740" />
+<img width="736" height="678" alt="IMG_7148" src="https://github.com/user-attachments/assets/0279cd93-76dd-404e-8143-57dbd47774e2" />
