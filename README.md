@@ -1,1 +1,1 @@
-hiyo I’m basically stan n I luv my gf so sooooo so much >_<
+hiyo I’m basically stan n I luv my angel so sooooo so much >_<
