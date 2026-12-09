@@ -1,5 +1,3 @@
-srry not srry.
-<img width="1170" height="786" alt="IMG_7328" src="https://github.com/user-attachments/assets/4840e2d6-8185-4e5d-b3ff-147e09e9387f" />
-<img width="750" height="757" alt="IMG_7329" src="https://github.com/user-attachments/assets/087a1a20-6b9f-4be9-8d21-ca90d9c6a389" />
-<img width="562" height="567" alt="IMG_7330" src="https://github.com/user-attachments/assets/198be2a6-6228-4e64-9945-eae8065e89f7" />
-<img width="736" height="678" alt="IMG_7148" src="https://github.com/user-attachments/assets/0279cd93-76dd-404e-8143-57dbd47774e2" />
+<img width="1024" height="576" alt="C75A3DF3-B084-48AC-9FE7-EBCD9CB12DE4" src="https://github.com/user-attachments/assets/35c3b809-3031-4cc1-ab20-7792da4ab511" />
+<img width="1170" height="789" alt="IMG_6967" src="https://github.com/user-attachments/assets/d7ee76f0-b7a9-4a7d-a965-9743b413d067" />
+<img width="720" height="720" alt="143D4A58-F1B1-4EC4-9C5A-8F84178503DF" src="https://github.com/user-attachments/assets/9d8e0fce-928e-4259-9de6-3878550e2654" />
